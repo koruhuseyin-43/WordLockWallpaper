@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WordLock</string>
+    <string name="title_current_word">Mevcut Kilit Ekranı Kelimesi</string>
+    <string name="btn_apply_now">Kilit Ekranına Uygula</string>
+    <string name="btn_next_word">Sonraki Kelime</string>
+    <string name="btn_mark_learned">Ezberledim (Öğrenildi)</string>
+    <string name="exposure_count_format">Görülme Sayısı: %1$d / %2$d</string>
+    <string name="level_label">Seviye: %s</string>
+</resources>
