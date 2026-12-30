@@ -1,84 +1,52 @@
-# 📱 WordLock - Kilit Ekranı İngilizce Kelime & Görsel Asistanı
+# 📱 WordLock — Bilimsel Aralıklı Tekrarlı Kilit Ekranı Kelime Asistanı
 
-**WordLock**, telefonunun **yalnızca kilit ekranını** kişisel bir İngilizce öğrenme paneline dönüştüren modern bir Android uygulamasıdır. Ana ekran duvar kağıdına dokunmaz!
+**WordLock**, telefonunun **yalnızca kilit ekranını** bilimsel bir İngilizce öğrenme paneline dönüştüren modern bir Android uygulamasıdır. Ana ekran duvar kâğıdına dokunmaz.
 
----
+## 📥 Android APK İndir (Son Sürüm — v2.0.0)
 
-## ✨ Temel Özellikler
-
-1. **Kelimeye Özel Otomatik Görsel (Görsel Hafıza / Visual Mnemonics):**
-   * Her kelime için (örneğin *abandon*, *curious*, *resilience*) internetten (Wikipedia & Unsplash & Picsum) yüksek çözünürlüklü ve tematik bir fotoğraf çeker.
-   * Görselin üzerine saat ve kilit ekranı simgelerinin okunabilmesi için estetik bir karanlık gradyan perde (vignette) ekler.
-
-2. **Bilimsel Aralıklı Tekrar (Ebbinghaus Eğrisi & Sayaç):**
-   * Telefonunun kilidini her açtığında kelimenin görülme sayacı (`exposureCount`) 1 artar.
-   * Beynin kelimeyi uzun süreli hafızaya kaydetmesi için gereken bilimsel eşiğe (varsayılan: 10 kilit açma) ulaşıldığında kelime otomatik olarak **"Öğrenilenler"** listesine aktarılır ve sıradaki yeni kelime kilit ekranına yerleşir.
-
-3. **Oxford Seviyeli Kelime Havuzu:**
-   * A1, A2, B1, B2 ve C1 seviyelerinde Oxford kelimeleri, fonetik telaffuzları (IPA), kelime türleri (noun, verb...), Türkçe anlamları ve hem İngilizce hem Türkçe örnek cümleleri içerir.
-
-4. **Kullanıcı Arayüzü (Jetpack Compose & Material 3):**
-   * Canlı kilit ekranı önizlemesi.
-   * "Kilit Ekranına Şimdi Uygula" butonu.
-   * "Sonraki Kelime" ve "Ezberledim" kısayolları.
-   * Öğrenilen tüm kelimeleri listeleme ve tekrar etme ekranı.
+👉 **[WordLock-v2.0.0.apk İndir (Tek Tıkla Doğrudan İndir)](https://github.com/koruhuseyin-43/WordLockWallpaper/releases/latest/download/WordLock-v2.0.0.apk)**  
+*(Alternatif olarak sağ taraftaki **[Releases](https://github.com/koruhuseyin-43/WordLockWallpaper/releases)** bölümünden indirebilirsiniz. İndirdikten sonra Android telefonunuzda "Bilinmeyen kaynaklardan yüklemeye izin ver" onayını vererek kurabilirsiniz.)*
 
 ---
 
-## 🛠 Proje Dosya Yapısı
+## ✨ Temel Özellikler (v2.0)
 
-```
-WordLockWallpaper/
-├── .github/workflows/build-apk.yml   # Otomatik bulutta APK derleyici (GitHub Actions)
-├── app/
-│   ├── src/main/
-│   │   ├── AndroidManifest.xml       # Kilit ekranı & arka plan izinleri
-│   │   ├── assets/
-│   │   │   └── oxford_words.json     # Oxford kelime havuzu ve Türkçe karşılıkları
-│   │   └── java/com/huseyinkoru/wordlock/
-│   │       ├── WordLockApp.kt         # Uygulama başlangıcı & arka plan servisi
-│   │       ├── data/                  # Room veritabanı, modeller & ImageService
-│   │       ├── engine/                # Duvar kağıdı render & kilit açma sayacı
-│   │       └── ui/                    # Jetpack Compose ekranları & ViewModel
-```
+1. **Bilimsel Aralıklı Tekrar Motoru (SM-2 & Ebbinghaus Eğrisi):**
+   * Rastgele kelimeler arasında atlamak yerine her kelime için bilimsel tekrar takvimi uygular:
+     * **Aşama 0:** İlk kez hemen gösterim
+     * **Aşama 1:** Aynı gün **+4 saat** sonra
+     * **Aşama 2:** Aynı gün **+10 saat** sonra
+     * **Aşama 3:** **1 gün** sonra
+     * **Aşama 4:** **3 gün** sonra
+     * **Aşama 5:** **7 gün** sonra
+     * **Aşama 6:** **14 gün** sonra
+     * **Aşama 7:** **30 gün** sonra ➔ **Kalıcı Hafıza ✅**
+   * Her tekrar turunda kelimenin gözden kaçmaması için kilit ekranında **2 kilit açma** boyunca kalır.
 
----
+2. **Haftalık 7 Yeni Kelime & Çevrimdışı Çalışma:**
+   * Her hafta otomatik olarak **7 yeni Oxford kelimesi** aktif öğrenme havuzuna eklenir.
+   * İnternet bağlantısı olmasa bile cihaz hafızasındaki kelimeler ve önbelleğe alınmış görsellerle kilit ekranı kesintisiz tekrar etmeye devam eder.
 
-## 🚀 APK'ya Dönüştürme (2 Kolay Yol)
+3. **İnternetten Otomatik Kelime & Fotoğraf Keşfi:**
+   * **Kelimeye Özel Fotoğraf (`ImageService`):** Wikimedia Commons, Wikipedia ve Picsum üzerinden her kelimeye uygun yüksek çözünürlüklü arka plan indirir.
+   * **Otomatik Kelime Çekme (`WordApiService`):** Havuz azaldığında veya güncelleme istendiğinde GitHub üzerinden ve açık sözlük/çeviri API'lerinden (*Datamuse + Free Dictionary API + MyMemory*) yeni kelimeler, okunuşlar, örnek cümleler ve Türkçe anlamlar indirir.
 
-### 🌟 1. Yol: GitHub ile Otomatik APK Alma (En Pratiği - Kurulum Gerektirmez)
-Bilgisayarında Android Studio veya Java yüklü değilse, bu klasörde senin için hazır bir **GitHub Actions** iş akışı (`build-apk.yml`) bulunmaktadır:
+4. **Haftalık Mini Sınav (`QuizScreen` & `WeeklyQuizWorker`):**
+   * Her **Cumartesi saat 09:00**'da bildirim gönderir.
+   * Bildirime dokunarak 5 soruluk İngilizce ➔ Türkçe çoktan seçmeli sınava girebilirsin.
+   * **Akıllı Ceza Sistemi:** Sınavda yanlış cevaplanan kelimelerin tekrar aralığı otomatik olarak kısaltılır ve daha sık gösterilir.
 
-1. [GitHub](https://github.com)'da ücretsiz yeni bir repo oluştur (istersen gizli/private yapabilirsin).
-2. Bu klasördeki (`WordLockWallpaper`) dosyaları o depoya yükle.
-3. GitHub otomatik olarak depodaki kodu birkaç dakika içinde derler.
-4. **Actions** sekmesine tıkla -> En son çalışan işe gir -> **Artifacts** kısmından `WordLock-Debug-APK` dosyasını indirip doğrudan telefonuna kur!
-
----
-
-### 💻 2. Yol: Android Studio ile APK Alma
-Eğer bilgisayarında Android Studio yüklüyse veya yüklemek istersen:
-
-1. Android Studio'yu aç ve **Open** diyerek `WordLockWallpaper` klasörünü seç.
-2. Gradle senkronizasyonunun bitmesini bekle (1-2 dakika sürer).
-3. Üst menüden **Build** -> **Build Bundle(s) / APK(s)** -> **Build APK(s)** seçeneğine tıkla.
-4. Sağ altta çıkan bildirime (`locate`) basarak oluşturulan `app-debug.apk` dosyasını telefonuna aktar ve kur.
+5. **Gramer Testi & Modern Açılış Ekranı (`GrammarQuizScreen` & `SplashScreen`):**
+   * Kelime ezberinin yanında İngilizce gramer pratiği yapabileceğin yerleşik gramer soru havuzu ve yenilenmiş arayüz.
 
 ---
 
-## 📝 Kendi Kelimelerini Eklemek
-İleride kendi özel kelimelerini eklemek istersen:
-`app/src/main/assets/oxford_words.json` dosyasını açıp dilediğin kelimeyi şu formatta eklemen yeterlidir:
+## 🚀 APK'ya Dönüştürme
 
-```json
-{
-  "english": "epiphany",
-  "turkish": "ani aydınlanma, idrak anı",
-  "phonetic": "/ɪˈpɪf.ən.i/",
-  "partOfSpeech": "noun",
-  "exampleEn": "He had an epiphany while walking in the rain.",
-  "exampleTr": "Yağmurda yürürken ani bir aydınlanma yaşadı.",
-  "level": "C1",
-  "imageKeyword": "lightbulb idea inspiration rain"
-}
-```
+### 💻 Android Studio ile Derleme
+1. Projeyi Android Studio'da aç.
+2. Üst menüden **Build** (veya `Alt` tuşu ➔ `Build`) ➔ **Generate App Bundles or APKs** ➔ **Build APK(s)** tıkla.
+3. Sağ alttaki bildirimde **`locate`** bağlantısına basıp `app-debug.apk` dosyasını telefonuna yükle.
+
+### ☁️ GitHub Actions ile Buluttan Derleme
+Projeyi GitHub'a pushladığında `.github/workflows/build-apk.yml` otomatik olarak `WordLock-Debug-APK` çıktısını oluşturur.

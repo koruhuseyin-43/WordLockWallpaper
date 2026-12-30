@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "a1_01",
+    "level": "A1",
+    "topic": "To Be (am/is/are)",
+    "question": "She ___ a student.",
+    "options": ["am", "is", "are", "be"],
+    "correctAnswer": "is",
+    "explanation": "Tekil 3. şahıs (he/she/it) ile 'is' kullanılır. 'am' yalnızca 'I' ile, 'are' ise 'you/we/they' ile kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_02",
+    "level": "A1",
+    "topic": "To Be (am/is/are)",
+    "question": "I ___ happy today.",
+    "options": ["is", "are", "am", "be"],
+    "correctAnswer": "am",
+    "explanation": "'I' zamiriyle her zaman 'am' kullanılır. Bu İngilizce'nin temel kuralıdır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_03",
+    "level": "A1",
+    "topic": "Plural Nouns",
+    "question": "Two ___ are on the table.",
+    "options": ["apple", "apples", "applees", "apple's"],
+    "correctAnswer": "apples",
+    "explanation": "İngilizce'de çoğul isimler genellikle sonuna '-s' eklenerek yapılır. 'apple' → 'apples'.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_04",
+    "level": "A1",
+    "topic": "Articles (a/an)",
+    "question": "___ umbrella is on the chair.",
+    "options": ["A", "An", "The", "Some"],
+    "correctAnswer": "An",
+    "explanation": "Sesli harfle (a, e, i, o, u) başlayan isimlerden önce 'an' kullanılır. 'umbrella' 'u' ile başlar.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_05",
+    "level": "A1",
+    "topic": "Possessive Pronouns",
+    "question": "This is ___ book. (Ben'in kitabım)",
+    "options": ["my", "me", "I", "mine"],
+    "correctAnswer": "my",
+    "explanation": "'My' bir ismin önünde kullanılan iyelik sıfatıdır (benim). 'Mine' ise iyelik zamiridir ve isimden sonra kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_06",
+    "level": "A1",
+    "topic": "Simple Present",
+    "question": "He ___ to school every day.",
+    "options": ["go", "goes", "going", "gone"],
+    "correctAnswer": "goes",
+    "explanation": "Geniş zaman (Simple Present) 3. tekil şahıs (he/she/it) için fiilin sonuna '-s' veya '-es' eklenir. 'go' → 'goes'.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_07",
+    "level": "A1",
+    "topic": "Negation",
+    "question": "I ___ like coffee.",
+    "options": ["not", "don't", "doesn't", "am not"],
+    "correctAnswer": "don't",
+    "explanation": "'I' zamiriyle olumsuz cümle yaparken 'do not' (kısa: don't) kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_08",
+    "level": "A1",
+    "topic": "Question Words",
+    "question": "___ is your name?",
+    "options": ["Where", "Who", "What", "When"],
+    "correctAnswer": "What",
+    "explanation": "İsim sormak için 'What' (ne/hangi) kullanılır. 'What is your name?' = 'Adın ne?'",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_09",
+    "level": "A1",
+    "topic": "There is / There are",
+    "question": "___ a cat under the table.",
+    "options": ["There are", "There is", "It is", "They are"],
+    "correctAnswer": "There is",
+    "explanation": "Tekil bir isimden önce 'There is' kullanılır. Çoğul isimler için 'There are' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_10",
+    "level": "A1",
+    "topic": "Colors & Adjectives",
+    "question": "The sky is ___.",
+    "options": ["bluing", "blues", "blue", "blued"],
+    "correctAnswer": "blue",
+    "explanation": "İngilizce'de sıfatlar değişmez. Tekil ya da çoğul olsun, sıfat her zaman aynı kalır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_11",
+    "level": "A1",
+    "topic": "Numbers & Age",
+    "question": "She is ___ years old. (12 yaşında)",
+    "options": ["twelve", "twelfth", "twelves", "twelve's"],
+    "correctAnswer": "twelve",
+    "explanation": "Yaş belirtirken temel sayı kullanılır (twelve = 12). Sıra sayısı (twelfth = 12.) buraya uygun değil.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_12",
+    "level": "A1",
+    "topic": "Days of the Week",
+    "question": "Today is ___. (Pazartesi)",
+    "options": ["Monday", "Tuesday", "Sunday", "Saturday"],
+    "correctAnswer": "Monday",
+    "explanation": "Haftanın günleri: Monday (Pazartesi), Tuesday (Salı), Wednesday (Çarşamba), Thursday (Perşembe), Friday (Cuma), Saturday (Cumartesi), Sunday (Pazar).",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_13",
+    "level": "A1",
+    "topic": "Can / Can't",
+    "question": "She ___ swim. (Yüzebiliyor)",
+    "options": ["can't", "cannot", "can", "cans"],
+    "correctAnswer": "can",
+    "explanation": "'Can' yetenek veya olasılık ifade eder. 'can swim' = yüzebilmek. 'can' her özneyle aynı kalır, değişmez.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_14",
+    "level": "A1",
+    "topic": "Have / Has",
+    "question": "They ___ two dogs.",
+    "options": ["has", "have", "having", "had"],
+    "correctAnswer": "have",
+    "explanation": "'Have' I/you/we/they ile kullanılır. 'Has' ise he/she/it ile kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_15",
+    "level": "A1",
+    "topic": "Prepositions of Place",
+    "question": "The book is ___ the bag.",
+    "options": ["in", "on", "at", "by"],
+    "correctAnswer": "in",
+    "explanation": "Bir şeyin içinde olduğunu belirtmek için 'in' kullanılır. 'The book is in the bag' = Kitap çantanın içinde.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_16",
+    "level": "A1",
+    "topic": "Subject Pronouns",
+    "question": "Ali and I ___ friends.",
+    "options": ["is", "am", "are", "be"],
+    "correctAnswer": "are",
+    "explanation": "Ali and I = we (biz) anlamına gelir. 'We' ile 'are' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_17",
+    "level": "A1",
+    "topic": "Object Pronouns",
+    "question": "Can you help ___? (beni)",
+    "options": ["I", "my", "me", "mine"],
+    "correctAnswer": "me",
+    "explanation": "Nesne konumunda (fiilin ardından) 'me' kullanılır. Özne konumunda 'I', iyelik için 'my' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_18",
+    "level": "A1",
+    "topic": "Yes/No Questions",
+    "question": "___ you like pizza?",
+    "options": ["Are", "Is", "Do", "Does"],
+    "correctAnswer": "Do",
+    "explanation": "'I/You/We/They' ile evet/hayır sorusu 'Do' ile başlar. 'Do you like...?' = Sever misin...?",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_19",
+    "level": "A1",
+    "topic": "Months of the Year",
+    "question": "My birthday is in ___. (Mart ayı)",
+    "options": ["May", "March", "Monday", "Morning"],
+    "correctAnswer": "March",
+    "explanation": "Aylar: January, February, March (Mart), April, May, June, July, August, September, October, November, December.",
+    "fromInternet": false
+  },
+  {
+    "id": "a1_20",
+    "level": "A1",
+    "topic": "Simple Present Questions",
+    "question": "Where ___ she live?",
+    "options": ["do", "does", "is", "are"],
+    "correctAnswer": "does",
+    "explanation": "He/she/it ile soru cümlesinde 'does' kullanılır. 'Does she live...?' = O nerede yaşıyor?",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_01",
+    "level": "A2",
+    "topic": "Past Simple (Regular)",
+    "question": "She ___ English yesterday.",
+    "options": ["study", "studied", "studyed", "studies"],
+    "correctAnswer": "studied",
+    "explanation": "Geçmiş zaman (Past Simple) düzenli fiillerde '-ed' eklenir. 'study' -y'li bitiyorsa 'y→i+ed' → 'studied'.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_02",
+    "level": "A2",
+    "topic": "Past Simple (Irregular)",
+    "question": "He ___ to the market. (gitti)",
+    "options": ["go", "goed", "went", "gone"],
+    "correctAnswer": "went",
+    "explanation": "'go' fiilinin düzensiz geçmiş zamanı 'went'tir. Düzensiz fiillerin geçmiş halleri ezberlenmelidir.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_03",
+    "level": "A2",
+    "topic": "Comparative Adjectives",
+    "question": "This car is ___ than that one.",
+    "options": ["fast", "more fast", "faster", "fastest"],
+    "correctAnswer": "faster",
+    "explanation": "Tek heceli sıfatlarda karşılaştırma için '-er' eklenir. 'fast' → 'faster'. İki ya da daha fazla heceli sıfatlarda 'more' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_04",
+    "level": "A2",
+    "topic": "Future (going to)",
+    "question": "I ___ visit my grandmother tomorrow.",
+    "options": ["am going to", "will going to", "go to", "am go to"],
+    "correctAnswer": "am going to",
+    "explanation": "'Be going to' planlanmış geleceği ifade eder. 'I am going to visit' = Ziyaret etmeyi planlıyorum.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_05",
+    "level": "A2",
+    "topic": "Countable vs Uncountable",
+    "question": "There isn't ___ milk in the fridge.",
+    "options": ["any", "some", "many", "a"],
+    "correctAnswer": "any",
+    "explanation": "Sayılamayan isimlerle olumsuz cümlelerde 'any' kullanılır. 'some' olumlu cümlelerde, 'many' sayılabilir isimlerle kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_06",
+    "level": "A2",
+    "topic": "Past Continuous",
+    "question": "We ___ TV when you called.",
+    "options": ["watched", "were watching", "are watching", "watch"],
+    "correctAnswer": "were watching",
+    "explanation": "Past Continuous (geçmişte devam eden eylem): was/were + fiil-ing. Başka bir eylem olduğunda arka planda devam eden eylemi gösterir.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_07",
+    "level": "A2",
+    "topic": "Superlative Adjectives",
+    "question": "Mount Everest is ___ mountain in the world.",
+    "options": ["taller", "the tallest", "most tall", "tall"],
+    "correctAnswer": "the tallest",
+    "explanation": "Üstünlük sıfatı 'the + sıfat-est' şeklinde yapılır. Tek heceli sıfatlarda '-est' eklenir ve 'the' ile kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_08",
+    "level": "A2",
+    "topic": "Prepositions of Time",
+    "question": "The class starts ___ 9 o'clock.",
+    "options": ["in", "on", "at", "by"],
+    "correctAnswer": "at",
+    "explanation": "Saat bildirmek için 'at' kullanılır: at 9 o'clock. 'in' ay/yıl/mevsim, 'on' gün için kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_09",
+    "level": "A2",
+    "topic": "Must / Have to",
+    "question": "You ___ wear a seatbelt. It's the law.",
+    "options": ["should", "must", "can", "might"],
+    "correctAnswer": "must",
+    "explanation": "'Must' zorunluluk ifade eder, genellikle konuşmacının kendi kararından gelir. 'Have to' dış bir kurala bağlı zorunluluktur.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_10",
+    "level": "A2",
+    "topic": "Past Simple Negation",
+    "question": "She ___ the film last night.",
+    "options": ["didn't watched", "doesn't watch", "didn't watch", "not watched"],
+    "correctAnswer": "didn't watch",
+    "explanation": "Geçmiş zamanda olumsuzluk 'didn't + mastar' ile yapılır. 'Didn't' zaten geçmişi gösterdiği için fiile '-ed' eklenmez.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_11",
+    "level": "A2",
+    "topic": "Should",
+    "question": "You look tired. You ___ rest.",
+    "options": ["must", "should", "can", "will"],
+    "correctAnswer": "should",
+    "explanation": "'Should' tavsiye vermek için kullanılır. 'Must' daha güçlü bir zorunluluk, 'should' ise öneri anlamı taşır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_12",
+    "level": "A2",
+    "topic": "Adverbs of Frequency",
+    "question": "She ___ drinks coffee in the morning.",
+    "options": ["always", "yesterday", "ago", "yet"],
+    "correctAnswer": "always",
+    "explanation": "Sıklık zarfları (always/usually/often/sometimes/rarely/never) geniş zamanda, fiilin önünde yer alır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_13",
+    "level": "A2",
+    "topic": "Conjunctions (and/but/or/so)",
+    "question": "I was tired, ___ I went to bed early.",
+    "options": ["but", "or", "so", "and"],
+    "correctAnswer": "so",
+    "explanation": "'So' sonuç bağlacıdır: 'yorgundum, bu yüzden erken yattım'. 'But' zıtlık, 'or' seçenek, 'and' ekleme için kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_14",
+    "level": "A2",
+    "topic": "Will (Future)",
+    "question": "I think it ___ rain tomorrow.",
+    "options": ["is going to", "will", "would", "is"],
+    "correctAnswer": "will",
+    "explanation": "Tahmin ve anlık kararlar için 'will' kullanılır. 'Going to' planlanmış eylemler için, 'will' ise ani kararlar veya tahminler için kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_15",
+    "level": "A2",
+    "topic": "Object Pronouns",
+    "question": "I called ___ but she didn't answer. (onu - bayan)",
+    "options": ["she", "her", "him", "hers"],
+    "correctAnswer": "her",
+    "explanation": "Nesne konumunda dişil 3. tekil şahıs için 'her' kullanılır. 'She' özne, 'her' nesne, 'hers' iyelik zamiridir.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_16",
+    "level": "A2",
+    "topic": "Irregular Past Tense",
+    "question": "We ___ a great movie last night. (gördük/izledik)",
+    "options": ["seen", "saw", "see", "seed"],
+    "correctAnswer": "saw",
+    "explanation": "'See' fiilinin düzensiz geçmiş zamanı 'saw'dur. 'Seen' past participle'dır (have seen ile kullanılır).",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_17",
+    "level": "A2",
+    "topic": "How much / How many",
+    "question": "___ people were at the party?",
+    "options": ["How much", "How many", "How often", "How long"],
+    "correctAnswer": "How many",
+    "explanation": "'How many' sayılabilir isimlerle (people, books, cars), 'How much' sayılamayan isimlerle (water, money) kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_18",
+    "level": "A2",
+    "topic": "Present Continuous",
+    "question": "She ___ on the phone right now.",
+    "options": ["talks", "is talking", "was talking", "talk"],
+    "correctAnswer": "is talking",
+    "explanation": "Şu anda devam eden eylemler için Present Continuous (am/is/are + fiil-ing) kullanılır. 'right now' bunu doğrular.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_19",
+    "level": "A2",
+    "topic": "Definite Article (the)",
+    "question": "Could you close ___ door, please?",
+    "options": ["a", "an", "the", "-"],
+    "correctAnswer": "the",
+    "explanation": "Daha önce bahsedilen veya konuşmacı ile dinleyicinin bildiği belirli bir şeyi işaret etmek için 'the' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "a2_20",
+    "level": "A2",
+    "topic": "Imperatives",
+    "question": "___ quiet in the library!",
+    "options": ["Being", "Be", "Are", "Is"],
+    "correctAnswer": "Be",
+    "explanation": "Emir cümlelerinde (imperatives) fiilin yalın hali kullanılır. 'Be quiet!' = Sessiz ol!",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_01",
+    "level": "B1",
+    "topic": "Present Perfect",
+    "question": "I ___ this movie three times.",
+    "options": ["see", "saw", "have seen", "had seen"],
+    "correctAnswer": "have seen",
+    "explanation": "Present Perfect (have/has + past participle) geçmişten günümüze etki eden deneyimleri ifade eder. 'Three times' gibi sayısal ifadelerle sıklıkla kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_02",
+    "level": "B1",
+    "topic": "Conditional Type 1 (Real)",
+    "question": "If it rains, we ___ stay at home.",
+    "options": ["will", "would", "had", "were"],
+    "correctAnswer": "will",
+    "explanation": "1. tip koşul cümlelerinde (gerçek/olası) 'if + simple present, will + mastar' yapısı kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_03",
+    "level": "B1",
+    "topic": "Passive Voice (Simple Present)",
+    "question": "English ___ all over the world.",
+    "options": ["speaks", "is spoken", "is speaking", "spoken"],
+    "correctAnswer": "is spoken",
+    "explanation": "Pasif çatı (Simple Present): 'is/are + past participle'. Özneye değil eyleme odaklanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_04",
+    "level": "B1",
+    "topic": "Relative Clauses",
+    "question": "The man ___ lives next door is a doctor.",
+    "options": ["which", "whose", "who", "whom"],
+    "correctAnswer": "who",
+    "explanation": "Kişiler için 'who' (özne konumunda), 'whom' (nesne konumunda) kullanılır. 'Which' nesneler için kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_05",
+    "level": "B1",
+    "topic": "Past Perfect",
+    "question": "By the time she arrived, we ___ dinner.",
+    "options": ["finished", "have finished", "had finished", "finish"],
+    "correctAnswer": "had finished",
+    "explanation": "Past Perfect (had + past participle) geçmişte başka bir eylemden önce tamamlanan olayları ifade eder.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_06",
+    "level": "B1",
+    "topic": "Reported Speech",
+    "question": "She said she ___ tired.",
+    "options": ["is", "was", "were", "has been"],
+    "correctAnswer": "was",
+    "explanation": "Dolaylı anlatımda zaman kayması olur: 'is' → 'was'. Konuşma geçmişte yapıldığı için Simple Present, Past Simple'a dönüşür.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_07",
+    "level": "B1",
+    "topic": "Gerund vs Infinitive",
+    "question": "She enjoys ___ in the park.",
+    "options": ["to walk", "walk", "walking", "walked"],
+    "correctAnswer": "walking",
+    "explanation": "'Enjoy' fiilinden sonra gerund (-ing) kullanılır. 'finish, avoid, suggest, mind' gibi fiillerden sonra da gerund gelir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_08",
+    "level": "B1",
+    "topic": "Present Perfect vs Past Simple",
+    "question": "___ to Paris? - Yes, I went there in 2019.",
+    "options": ["Did you ever go", "Have you ever been", "Were you ever", "Do you ever go"],
+    "correctAnswer": "Have you ever been",
+    "explanation": "'Ever' ile deneyim sorarken Present Perfect kullanılır. Ama cevap belirli bir zaman içeriyorsa (2019) Past Simple kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_09",
+    "level": "B1",
+    "topic": "Modal Verbs (Possibility)",
+    "question": "She's not here. She ___ be at the library.",
+    "options": ["must", "might", "should", "will"],
+    "correctAnswer": "might",
+    "explanation": "'Might' olasılık ifade eder (belki). 'Must' güçlü çıkarım, 'should' beklenti, 'will' kesin gelecek anlamı taşır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_10",
+    "level": "B1",
+    "topic": "Passive Voice (Past Simple)",
+    "question": "The Eiffel Tower ___ in 1889.",
+    "options": ["built", "was built", "has been built", "is built"],
+    "correctAnswer": "was built",
+    "explanation": "Geçmiş zaman pasif çatı: 'was/were + past participle'. Belirli bir geçmiş zaman (1889) olduğu için Past Simple Passive kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_11",
+    "level": "B1",
+    "topic": "Adjective Order",
+    "question": "She wore a ___ dress.",
+    "options": ["red beautiful long", "beautiful long red", "long beautiful red", "beautiful red long"],
+    "correctAnswer": "beautiful long red",
+    "explanation": "İngilizce'de sıfat sırası: Görüş > Boyut > Yaş > Şekil > Renk > Köken > Madde. 'beautiful (görüş) + long (boyut) + red (renk)'.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_12",
+    "level": "B1",
+    "topic": "Conditional Type 2 (Unreal)",
+    "question": "If I ___ rich, I would travel the world.",
+    "options": ["am", "was", "were", "be"],
+    "correctAnswer": "were",
+    "explanation": "2. tip koşul (hayali/gerçek dışı): 'if + were/past simple, would + mastar'. 'Were' resmi kullanımda tercih edilir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_13",
+    "level": "B1",
+    "topic": "Used to",
+    "question": "He ___ smoke, but now he doesn't.",
+    "options": ["used to", "is used to", "was used to", "use to"],
+    "correctAnswer": "used to",
+    "explanation": "'Used to + mastar' geçmişte yapılan ama artık yapılmayan alışkanlıkları ifade eder. 'Is/am used to' ise alışkın olmak anlamına gelir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_14",
+    "level": "B1",
+    "topic": "Phrasal Verbs",
+    "question": "Can you ___ the volume? It's too loud.",
+    "options": ["turn up", "turn on", "turn down", "turn off"],
+    "correctAnswer": "turn down",
+    "explanation": "'Turn down' sesi/ısıyı azaltmak demektir. 'Turn up' artırmak, 'turn on' açmak, 'turn off' kapatmak anlamına gelir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_15",
+    "level": "B1",
+    "topic": "Quantifiers",
+    "question": "___ students passed the exam, but not all.",
+    "options": ["Much", "Every", "Most", "Any"],
+    "correctAnswer": "Most",
+    "explanation": "'Most' çoğunluğu ifade eder ama hepsini değil. 'Much' sayılamayan isimlerle, 'Every' her birini (tekil), 'Any' olumlu önerilerde/sorularda kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_16",
+    "level": "B1",
+    "topic": "So / Such",
+    "question": "It was ___ a hot day that we stayed inside.",
+    "options": ["so", "such", "very", "too"],
+    "correctAnswer": "such",
+    "explanation": "'Such + a/an + sıfat + isim': 'such a hot day'. 'So + sıfat': 'so hot'. İsimle birlikte 'such', yalnız sıfatla 'so' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_17",
+    "level": "B1",
+    "topic": "Unless",
+    "question": "You'll fail ___ you study hard.",
+    "options": ["if", "unless", "although", "because"],
+    "correctAnswer": "unless",
+    "explanation": "'Unless' = 'if not' anlamına gelir. 'You'll fail unless you study' = Çalışmazsan başaramazsın.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_18",
+    "level": "B1",
+    "topic": "Despite / Although",
+    "question": "___ being tired, she finished the project.",
+    "options": ["Although", "Despite", "Because", "However"],
+    "correctAnswer": "Despite",
+    "explanation": "'Despite/In spite of + isim/gerund' kullanılır: 'despite being tired'. 'Although + özne + yüklem' cümle yapısı gerektirir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_19",
+    "level": "B1",
+    "topic": "Infinitive of Purpose",
+    "question": "He went to the store ___ buy some milk.",
+    "options": ["for", "so that", "to", "in order"],
+    "correctAnswer": "to",
+    "explanation": "Amaç belirtmek için 'to + mastar' (infinitive of purpose) kullanılır: 'to buy' = almak için.",
+    "fromInternet": false
+  },
+  {
+    "id": "b1_20",
+    "level": "B1",
+    "topic": "Have something done",
+    "question": "She ___ her hair cut last week.",
+    "options": ["got", "had", "made", "let"],
+    "correctAnswer": "had",
+    "explanation": "'Have something done' yapısı başkasının yaptırdığı eylemleri gösterir: 'had her hair cut' = saçını kestirdi (berbere gitti).",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_01",
+    "level": "B2",
+    "topic": "Conditional Type 3",
+    "question": "If she had studied harder, she ___ the exam.",
+    "options": ["would pass", "would have passed", "had passed", "will pass"],
+    "correctAnswer": "would have passed",
+    "explanation": "3. tip koşul (geçmişteki hayali durum): 'if + had + past participle, would have + past participle'. Pişmanlık veya alternatif geçmiş ifade eder.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_02",
+    "level": "B2",
+    "topic": "Passive Voice (Perfect)",
+    "question": "The report ___ by Friday.",
+    "options": ["will finish", "will be finished", "will have finished", "will be finishing"],
+    "correctAnswer": "will be finished",
+    "explanation": "Gelecek zaman pasif çatı: 'will + be + past participle'. Özne eylemden değil, eylemin kendisinden bahsedilir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_03",
+    "level": "B2",
+    "topic": "Inversion",
+    "question": "___, I would have called you.",
+    "options": ["Had I known", "If I had known", "If I knew", "I had known"],
+    "correctAnswer": "Had I known",
+    "explanation": "Formal İngilizcede 'if' düşürülerek inversion yapılır: 'If I had known' → 'Had I known'. Üçüncü tip koşullarda yaygındır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_04",
+    "level": "B2",
+    "topic": "Cleft Sentences",
+    "question": "It was ___ who broke the window.",
+    "options": ["him", "he", "his", "himself"],
+    "correctAnswer": "he",
+    "explanation": "Cleft cümle: 'It was + özne + who/that'. 'It was he who broke...' Resmi kullanımda özne zamiri (he) kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_05",
+    "level": "B2",
+    "topic": "Mixed Conditionals",
+    "question": "If I had taken that job, I ___ rich now.",
+    "options": ["would be", "would have been", "had been", "will be"],
+    "correctAnswer": "would be",
+    "explanation": "Karışık koşul: Geçmiş koşul + Şimdiki sonuç. 'If + had + pp (geçmiş), would + mastar (şimdi)'. Geçmişteki kararın bugüne etkisi.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_06",
+    "level": "B2",
+    "topic": "Subjunctive",
+    "question": "The doctor recommended that he ___ more rest.",
+    "options": ["gets", "get", "got", "getting"],
+    "correctAnswer": "get",
+    "explanation": "Öneri/talep fiilleri (recommend, suggest, insist, demand) sonrasında gelen 'that' cümlesinde subjunctive (mastar) kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_07",
+    "level": "B2",
+    "topic": "Emphatic Structures",
+    "question": "___ did she say that made you angry?",
+    "options": ["What was it", "What it was", "What was", "It was what"],
+    "correctAnswer": "What was it",
+    "explanation": "'What was it that...?' vurgulu soru yapısıdır (cleft question). 'What was it that she said?' = O ne dedi de sinirlendin?",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_08",
+    "level": "B2",
+    "topic": "Discourse Markers",
+    "question": "He works hard. ___, he rarely succeeds.",
+    "options": ["Therefore", "Nevertheless", "In addition", "As a result"],
+    "correctAnswer": "Nevertheless",
+    "explanation": "'Nevertheless' = 'buna rağmen, yine de'. Zıtlık ifade eder. 'Therefore/As a result' sonuç, 'In addition' ekleme için kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_09",
+    "level": "B2",
+    "topic": "Gerund vs Infinitive (Meaning Change)",
+    "question": "I remember ___ the door, but it might be unlocked now.",
+    "options": ["lock", "locking", "to lock", "locked"],
+    "correctAnswer": "locking",
+    "explanation": "'Remember + gerund' geçmişte yapılan bir şeyi hatırlamak demektir. 'Remember + infinitive' ise yapılması gereken bir şeyi hatırlamak anlamına gelir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_10",
+    "level": "B2",
+    "topic": "Passive with Modals",
+    "question": "This problem ___ solved immediately.",
+    "options": ["must solve", "must be solving", "must be solved", "must have solve"],
+    "correctAnswer": "must be solved",
+    "explanation": "Modal + pasif: 'modal + be + past participle'. 'Must be solved' = çözülmesi gerekiyor.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_11",
+    "level": "B2",
+    "topic": "Reported Speech (Complex)",
+    "question": "He asked me where I ___ going.",
+    "options": ["am", "was", "were", "had been"],
+    "correctAnswer": "was",
+    "explanation": "Dolaylı anlatımda 'am going' → 'was going' olur (zaman kayması). Soru dolaylıya çevrilince yardımcı fiil özneden önce gelmez.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_12",
+    "level": "B2",
+    "topic": "Wish / If only",
+    "question": "I wish I ___ more time right now.",
+    "options": ["have", "had", "would have", "having"],
+    "correctAnswer": "had",
+    "explanation": "'Wish + past simple' şimdiki veya genel bir duruma duyulan pişmanlığı ifade eder: 'I wish I had more time' = Keşke daha fazla vaktim olsaydı.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_13",
+    "level": "B2",
+    "topic": "Fronting / Emphasis",
+    "question": "___ did I realize my mistake.",
+    "options": ["Only then", "Only than", "Hardly", "No sooner"],
+    "correctAnswer": "Only then",
+    "explanation": "'Only then' ifadesinin cümle başına gelmesi inversion gerektirir: 'Only then did I realize' = Ancak o zaman fark ettim.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_14",
+    "level": "B2",
+    "topic": "Participle Clauses",
+    "question": "___ in France, she speaks French fluently.",
+    "options": ["Born", "Having born", "Being born", "To be born"],
+    "correctAnswer": "Born",
+    "explanation": "Edilgen ortaç cümleciği (past participle clause) ile neden-sonuç anlatılır: 'Born in France, she...' = 'Fransa'da doğduğu için...' ('Having born' edilgen olmadığı için yanlıştır).",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_15",
+    "level": "B2",
+    "topic": "Concession Clauses",
+    "question": "___ hard he tried, he couldn't open the door.",
+    "options": ["However", "Although", "Despite", "Even"],
+    "correctAnswer": "However",
+    "explanation": "'However + sıfat/zarf + özne + yüklem' yapısı: 'However hard he tried' = Ne kadar uğraşırsa uğraşsın. Bu özel bir taviz bağlacı yapısıdır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_16",
+    "level": "B2",
+    "topic": "Future Perfect",
+    "question": "By next year, I ___ here for ten years.",
+    "options": ["will be working", "will have been working", "will work", "have worked"],
+    "correctAnswer": "will have been working",
+    "explanation": "Future Perfect Continuous: 'will have been + fiil-ing'. Belirli bir gelecek zamana kadar devam edecek eylemi vurgular.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_17",
+    "level": "B2",
+    "topic": "Nominalization",
+    "question": "The ___ of the new bridge was delayed. (inşa etmek)",
+    "options": ["construct", "constructing", "construction", "constructed"],
+    "correctAnswer": "construction",
+    "explanation": "Nominalization (nominalizasyon): Fiilden isim türetme. 'construct' (fiil) → 'construction' (isim). Akademik ve resmi dilde yaygındır.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_18",
+    "level": "B2",
+    "topic": "Collocations",
+    "question": "She ___ a decision after a long discussion.",
+    "options": ["did", "made", "took", "had"],
+    "correctAnswer": "made",
+    "explanation": "'Make a decision' sabit bir kollokasyondur (kelime kombinasyonu). 'Do homework', 'take a risk', 'have a bath' gibi kombinasyonlar ezberlenmeli.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_19",
+    "level": "B2",
+    "topic": "Ellipsis & Substitution",
+    "question": "A: Are you coming? B: I might ___ later.",
+    "options": ["do", "come", "be", "so"],
+    "correctAnswer": "do",
+    "explanation": "İngilizcede tekrarı önlemek için fiil yardımcıyla değiştirilir (ellipsis). 'I might do (= come)' – fiil tekrar edilmez, yardımcıyla ifade edilir.",
+    "fromInternet": false
+  },
+  {
+    "id": "b2_20",
+    "level": "B2",
+    "topic": "Prepositional Phrases",
+    "question": "She succeeded ___ great difficulty.",
+    "options": ["in spite", "despite of", "in spite of", "despite for"],
+    "correctAnswer": "in spite of",
+    "explanation": "'In spite of + isim/gerund' doğru yapıdır. 'Despite' de doğrudur ama 'of' almaz. 'Despite of' yanlıştır.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_01",
+    "level": "C1",
+    "topic": "Advanced Passive Constructions",
+    "question": "The results are said ___ very promising.",
+    "options": ["to be", "being", "be", "to have been"],
+    "correctAnswer": "to be",
+    "explanation": "'Be said/reported/believed + to infinitive' yapısı resmi ve akademik İngilizcede yaygındır. Şimdiki zaman için 'to be', geçmiş için 'to have been' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_02",
+    "level": "C1",
+    "topic": "Advanced Inversion",
+    "question": "Not only ___ late, but he also forgot to call.",
+    "options": ["he was", "was he", "he is", "is he"],
+    "correctAnswer": "was he",
+    "explanation": "'Not only' cümle başına geldiğinde inversion olur: 'Not only was he late...' Bu negatif başlangıçlarda yaygındır (hardly, never, rarely, seldom).",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_03",
+    "level": "C1",
+    "topic": "Nominal Relative Clauses",
+    "question": "___ is said about this topic is often misunderstood.",
+    "options": ["That", "What", "Which", "Whoever"],
+    "correctAnswer": "What",
+    "explanation": "'What' bir bütün nominal relative clause (isim cümlesi) oluşturur: 'What is said' = söylenenler/söylenen şey. Cümlede özne/nesne görevi görür.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_04",
+    "level": "C1",
+    "topic": "Hedging Language",
+    "question": "The findings ___ suggest a link between diet and health.",
+    "options": ["clearly", "would seem to", "absolutely", "certainly"],
+    "correctAnswer": "would seem to",
+    "explanation": "Akademik yazında kesin yargıdan kaçınmak için 'hedging' kullanılır: 'would seem to, appears to, may indicate' gibi ifadeler. Kesinlik belirtenler (clearly, absolutely) hedging değildir.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_05",
+    "level": "C1",
+    "topic": "Advanced Conditionals",
+    "question": "___ you to reconsider, I would be grateful.",
+    "options": ["Should", "Would", "If", "Had"],
+    "correctAnswer": "Should",
+    "explanation": "Resmi ve nazik ricada 'Should + özne + mastar' yapısı inversion ile kullanılır: 'Should you reconsider' = Tekrar düşünmeniz durumunda.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_06",
+    "level": "C1",
+    "topic": "Idiomatic Expressions",
+    "question": "He always ___ the issue instead of solving it.",
+    "options": ["beats around the bush", "hits the nail on the head", "lets the cat out", "bites the bullet"],
+    "correctAnswer": "beats around the bush",
+    "explanation": "'Beat around the bush' = konunun etrafında dolaşmak, direkt söylememek. 'Hit the nail on the head' = tam isabet etmek. 'Bite the bullet' = zorluğa katlanmak.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_07",
+    "level": "C1",
+    "topic": "Discourse Cohesion",
+    "question": "The proposal was well-received; ___, the committee approved it unanimously.",
+    "options": ["furthermore", "conversely", "accordingly", "nonetheless"],
+    "correctAnswer": "accordingly",
+    "explanation": "'Accordingly' = buna uygun olarak, bu nedenle (sonuç bağlacı). 'Furthermore' ekleme, 'conversely' zıtlık, 'nonetheless' taviz ifade eder.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_08",
+    "level": "C1",
+    "topic": "Advanced Participle Clauses",
+    "question": "___ the report, I noticed several discrepancies.",
+    "options": ["Having read", "Reading", "To read", "Read"],
+    "correctAnswer": "Having read",
+    "explanation": "'Having + past participle' tamamlanmış önceki bir eylemi gösterir. Rapordan önce okuma gerçekleştiğinden 'Having read' doğrudur.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_09",
+    "level": "C1",
+    "topic": "Concessive Structures",
+    "question": "___ the fact that he is experienced, he still makes mistakes.",
+    "options": ["Despite", "Although", "Even so", "However"],
+    "correctAnswer": "Despite",
+    "explanation": "'Despite the fact that + cümle' veya 'Despite + isim/gerund' kullanılır. Bu yapıda 'the fact that' sayesinde 'despite' bir cümleyle kullanılabilir hale gelir.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_10",
+    "level": "C1",
+    "topic": "Epistemic Modality",
+    "question": "The document ___ been signed before the meeting.",
+    "options": ["should have", "must", "ought", "would"],
+    "correctAnswer": "should have",
+    "explanation": "'Should have + past participle' geçmişte yapılması gereken ama yapılmayan eylemleri ifade eder. 'Must have' geçmiş çıkarım, 'would have' hayali geçmiş sonuç ifade eder.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_11",
+    "level": "C1",
+    "topic": "Complex Noun Phrases",
+    "question": "The recently ___ guidelines caused controversy.",
+    "options": ["published", "publishing", "publish", "publishes"],
+    "correctAnswer": "published",
+    "explanation": "İsim öbeği içinde sıfat işlevi gören past participle: 'recently published guidelines' = kısa süre önce yayımlanan kılavuzlar. Edilgen anlam taşır.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_12",
+    "level": "C1",
+    "topic": "Register & Formality",
+    "question": "Could you ___ fill in this form? (resmi talep)",
+    "options": ["possibly", "just", "simply", "maybe"],
+    "correctAnswer": "possibly",
+    "explanation": "'Could you possibly...' son derece kibar ve resmi bir talep biçimidir. 'Just' daha gayri resmi, 'possibly' ise resmi bağlamda tercih edilir.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_13",
+    "level": "C1",
+    "topic": "Advanced Relative Clauses",
+    "question": "She gave a speech, ___ surprised everyone.",
+    "options": ["which", "that", "what", "who"],
+    "correctAnswer": "which",
+    "explanation": "Virgüllü (non-defining) relative clause tüm cümleye veya önceki duruma atıfta bulunur ve 'which' kullanır. 'That' non-defining cümlelerde kullanılamaz.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_14",
+    "level": "C1",
+    "topic": "Abstract Nouns",
+    "question": "His ___ in finishing the task impressed everyone. (azim)",
+    "options": ["persist", "persistent", "persistence", "persisting"],
+    "correctAnswer": "persistence",
+    "explanation": "'Persistence' (isim) = azim, ısrar. 'Persist' (fiil), 'persistent' (sıfat). Boşluktan sonra isim gerekiyor (his + isim).",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_15",
+    "level": "C1",
+    "topic": "Fronting for Emphasis",
+    "question": "___ only then did we understand the full impact.",
+    "options": ["It was", "There was", "Only", "Not"],
+    "correctAnswer": "Not",
+    "explanation": "'Not only then... but also' yapısı ya da 'Not until... did we' gibi negatif başlangıçlar inversiona neden olur. 'Not only then did we' = Yalnızca o zaman anladık.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_16",
+    "level": "C1",
+    "topic": "Lexical Collocations",
+    "question": "The company ___ bankruptcy last year.",
+    "options": ["made", "did", "filed for", "went into"],
+    "correctAnswer": "filed for",
+    "explanation": "'File for bankruptcy' = iflası resmen bildirmek için başvurmak. 'Go bankrupt' = iflas etmek. 'File for' hukuki terminolojide standart kollokasyondur.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_17",
+    "level": "C1",
+    "topic": "Concord / Agreement",
+    "question": "Neither the manager nor the employees ___ happy.",
+    "options": ["was", "were", "is", "are"],
+    "correctAnswer": "were",
+    "explanation": "'Neither... nor' ile fiil en yakın özneye göre uyum sağlar. 'Employees' (çoğul) fiile yakın, bu nedenle 'were' kullanılır.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_18",
+    "level": "C1",
+    "topic": "Irony & Understatement",
+    "question": "Saying 'That's not bad' when something is excellent is an example of ___.",
+    "options": ["hyperbole", "understatement", "litotes", "euphemism"],
+    "correctAnswer": "understatement",
+    "explanation": "'Understatement' = küçümseme/hafife alma. 'Litotes' olumsuz ifadeyle olumlu anlatımdır ('not bad' = iyi). Bu ince bir ayrım; genellikle ikisi iç içe geçer.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_19",
+    "level": "C1",
+    "topic": "Dependent Prepositions",
+    "question": "She is not aware ___ the consequences.",
+    "options": ["about", "of", "for", "with"],
+    "correctAnswer": "of",
+    "explanation": "'Be aware of' = -in farkında olmak. Dependent prepositions (bağımlı edatlar) fiil/sıfatla birlikte sabittir ve ezberlenmesi gerekir.",
+    "fromInternet": false
+  },
+  {
+    "id": "c1_20",
+    "level": "C1",
+    "topic": "Advanced Modality",
+    "question": "The project ___ been completed on time, but there were delays.",
+    "options": ["could have", "can have", "would", "should"],
+    "correctAnswer": "could have",
+    "explanation": "'Could have + past participle' geçmişte mümkün olan ama gerçekleşmeyen durumu ifade eder. 'The project could have been completed' = Proje tamamlanabilirdi (ama tamamlanamadı).",
+    "fromInternet": false
+  }
+]
